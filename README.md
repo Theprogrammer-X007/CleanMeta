@@ -1,5 +1,5 @@
 # CleanMeta 🔍
-**Supprimez les métadonnées cachées de vos fichiers — Photos, Vidéos, PDFs**
+**Supprimez les métadonnées cachées de vos fichiers - Photos, Vidéos, PDFs**
 
 ## Aperçu du projet
 ![Interface principale](screenshots/1.png)
@@ -31,6 +31,6 @@ Ouvrez **http://localhost:5000** dans votre navigateur.
 | Vidéos  | MP4, MOV, M4V (métadonnées basiques) |
 
 ## Architecture
-- **Backend** : Flask (Python) — traitement en mémoire, aucun fichier stocké sur disque
-- **Frontend** : HTML/CSS/JS intégré — interface sombre, design professionnel
+- **Backend** : Flask (Python) - traitement en mémoire, aucun fichier stocké sur disque
+- **Frontend** : HTML/CSS/JS intégré - interface sombre, design pro
 - **Sécurité** : Token aléatoire par upload, traitement local uniquement
